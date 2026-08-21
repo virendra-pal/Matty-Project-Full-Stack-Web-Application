@@ -1,6 +1,12 @@
 # Matty - Fullstack Project
 
-This repository contains both the **frontend** (React + Vite) and the **backend** (Node.js + Express + AWS + Firebase) for the Matty project.
+Matty is an online graphic editor that gives users a simple yet powerful way to personalize their photos right in the browser. The platform allows anyone to upload an image, choose from a wide variety of frames and design templates, and apply them instantly to transform an ordinary photo into a polished, ready-to-use graphic. Once edited, users can export their creation and use it however they like — including setting it as their desktop wallpaper — making Matty not just an editing tool but a complete personalization experience.
+
+The project is built as a full-stack web application, split into a dedicated frontend and backend to ensure a smooth, responsive, and scalable experience. The frontend is built using React, a component-based JavaScript library that enables a fast, interactive, and dynamic user interface, and is powered by Vite as the build tool, which provides lightning-fast development server startup and hot module reloading for a smoother development workflow. This combination ensures that the photo editing experience — including live previews, frame selection, and canvas manipulation — feels seamless and responsive to the user.
+
+On the backend, Matty is powered by Node.js along with the Express framework, which together handle server-side logic, routing, and API requests efficiently. This backend architecture manages everything from processing user requests to handling business logic for editing operations. For cloud infrastructure and file storage, the project integrates AWS, which is used to store and serve user-uploaded images and edited outputs reliably and at scale. Additionally, Firebase is used to handle authentication and real-time data management, allowing users to securely sign in, save their projects, and access their edited photos across sessions.
+
+Together, this tech stack — React and Vite on the frontend, and Node.js, Express, AWS, and Firebase on the backend — allows Matty to deliver a fast, secure, and user-friendly platform for creative photo editing.
 
 ---
 
