@@ -36,8 +36,6 @@ npm run dev
 Frontend runs by default at:  
 👉 http://localhost:5173  
 
-You can also edit directly in [Lovable](https://lovable.dev/projects/e270329f-6ad3-4486-81ca-6460d701de6a).
-
 ---
 
 ## ⚙️ Backend (Server) Setup
@@ -91,4 +89,4 @@ Server runs by default at:
    cd <YOUR_PROJECT_NAME>
    ```
 2. Work inside `frontend/` or `server/` as needed.  
-3. Push changes → will sync with Lovable.
+3. Push changes
